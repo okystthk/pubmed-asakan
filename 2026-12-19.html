@@ -1,0 +1,188 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex, nofollow"><title>PubMed 朝刊 2026-12-19</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --paper:#F6F7F9; --panel:#FFFFFF; --ink:#15181C; --ink-soft:#4E5966;
+  --rule:#D5DAE1; --rule-hard:#A9B2BE;
+  --accent:#1B5E8C; --must:#A8271F; --fyi:#7A5A10;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#101317; --panel:#161A20; --ink:#E6EAEF; --ink-soft:#97A2AF;
+    --rule:#262C34; --rule-hard:#3A424D;
+    --accent:#7FB6DC; --must:#E8867D; --fyi:#D7B15F;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#101317; --panel:#161A20; --ink:#E6EAEF; --ink-soft:#97A2AF;
+  --rule:#262C34; --rule-hard:#3A424D;
+  --accent:#7FB6DC; --must:#E8867D; --fyi:#D7B15F;
+}
+body{
+  background:var(--paper); color:var(--ink); margin:0;
+  padding-inline:16px; padding-block:0 56px;
+  font-family:"Hiragino Kaku Gothic ProN","Yu Gothic Medium","Yu Gothic","Noto Sans JP",system-ui,sans-serif;
+  font-size:15px; line-height:1.75; -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:660px; margin-inline:auto;}
+.mono{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace; font-variant-numeric:tabular-nums;}
+.mincho{font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",Georgia,serif;}
+
+/* 題字 */
+header.nameplate{padding-block:28px 14px; border-bottom:2px solid var(--rule-hard);}
+.nameplate h1{
+  margin:0; font-size:34px; line-height:1.15; font-weight:600; letter-spacing:.06em;
+  text-wrap:balance;
+}
+.nameplate .sub{
+  display:flex; flex-wrap:wrap; gap:6px 14px; align-items:baseline;
+  margin-top:10px; font-size:12px; letter-spacing:.08em; color:var(--ink-soft); text-transform:uppercase;
+}
+.nameplate .sub .scope{text-transform:none; letter-spacing:.02em;}
+
+/* 節見出し */
+h2.band{
+  display:flex; align-items:baseline; gap:10px;
+  margin:34px 0 0; padding-bottom:6px; border-bottom:1px solid var(--rule-hard);
+  font-size:13px; letter-spacing:.14em; font-weight:700;
+}
+h2.band .count{margin-left:auto; font-size:11px; font-weight:400; color:var(--ink-soft);}
+h2.must{color:var(--must);} h2.fyi{color:var(--fyi);}
+
+/* 記事 */
+article{padding-block:20px; border-bottom:1px solid var(--rule);}
+article .eyebrow{
+  display:flex; flex-wrap:wrap; gap:4px 10px; align-items:baseline;
+  font-size:11.5px; letter-spacing:.04em; color:var(--ink-soft);
+}
+article .eyebrow .j{color:var(--accent); font-weight:600;}
+article .eyebrow .sep{color:var(--rule-hard);}
+article h3{
+  margin:7px 0 0; font-size:20px; line-height:1.5; font-weight:600;
+  text-wrap:balance; border-left:3px solid var(--rule-hard); padding-left:12px;
+}
+article.p-must h3{border-left-color:var(--must);}
+article.p-fyi h3{border-left-color:var(--fyi);}
+article .orig{margin:8px 0 0; padding-left:15px; font-size:12px; line-height:1.6; color:var(--ink-soft);}
+
+ul.findings{margin:14px 0 0; padding:0 0 0 15px; list-style:none; display:flex; flex-direction:column; gap:5px;}
+ul.findings li{
+  position:relative; padding-left:16px; font-size:14px; line-height:1.7;
+  font-variant-numeric:tabular-nums;
+}
+ul.findings li::before{
+  content:""; position:absolute; left:2px; top:.72em;
+  width:5px; height:5px; background:var(--rule-hard);
+}
+
+dl.notes{margin:14px 0 0; padding-left:15px; display:grid; grid-template-columns:auto 1fr; gap:6px 10px; font-size:13.5px;}
+dl.notes dt{
+  font-size:10.5px; letter-spacing:.1em; font-weight:700; color:var(--ink-soft);
+  white-space:nowrap; padding-top:.4em;
+}
+dl.notes dd{margin:0; line-height:1.7;}
+dl.notes .imp{color:var(--ink);}
+dl.notes .lim{color:var(--ink-soft);}
+
+article .num{
+  display:inline-flex; align-items:center; justify-content:center;
+  min-width:22px; height:22px; margin-right:8px; padding:0 5px;
+  border:1px solid var(--rule-hard); border-radius:2px;
+  font-size:12px; font-weight:600; color:var(--ink-soft); vertical-align:2px;
+}
+article.p-must .num{border-color:var(--must); color:var(--must);}
+article.p-fyi .num{border-color:var(--fyi); color:var(--fyi);}
+button.save{
+  display:inline-flex; align-items:center; gap:5px;
+  padding:6px 12px; border:1px solid var(--accent); border-radius:3px;
+  background:transparent; color:var(--accent); cursor:pointer;
+  font-family:inherit; font-size:11.5px; letter-spacing:.03em; line-height:1.4;
+}
+button.save:hover:not(:disabled){background:var(--accent); color:var(--paper);}
+button.save:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
+button.save:disabled{cursor:default;}
+button.save.done{border-color:var(--rule-hard); color:var(--ink-soft); background:transparent;}
+button.save.failed{border-color:var(--must); color:var(--must);}
+article footer{
+  display:flex; flex-wrap:wrap; gap:8px 14px; align-items:baseline;
+  margin-top:14px; padding-left:15px; font-size:11.5px;
+}
+article footer .tags{color:var(--ink-soft); letter-spacing:.03em; margin-left:auto;}
+article footer a{color:var(--accent); text-decoration:none; border-bottom:1px solid currentColor; padding-bottom:1px;}
+article footer a:hover{background:color-mix(in srgb, var(--accent) 12%, transparent);}
+article footer a:focus-visible{outline:2px solid var(--accent); outline-offset:3px;}
+
+.colophon{margin-top:26px; font-size:11.5px; line-height:1.9; color:var(--ink-soft);}
+.colophon .line{display:block;}
+/* 過去号一覧 */
+ol.issues{margin:0; padding:0; list-style:none;}
+ol.issues li{border-bottom:1px solid var(--rule);}
+ol.issues a{
+  display:flex; flex-wrap:wrap; gap:4px 14px; align-items:baseline;
+  padding-block:15px; color:inherit; text-decoration:none;
+}
+ol.issues a:hover{background:color-mix(in srgb, var(--accent) 7%, transparent);}
+ol.issues a:focus-visible{outline:2px solid var(--accent); outline-offset:-2px;}
+ol.issues .d{font-size:14px; letter-spacing:.04em; color:var(--accent); font-weight:600;}
+ol.issues .c{font-size:11.5px; color:var(--ink-soft); margin-left:auto;}
+ol.issues .h{flex-basis:100%; font-size:13.5px; line-height:1.6; color:var(--ink-soft);}
+nav.crumb{padding-block:14px 0; font-size:12px;}
+nav.crumb a{color:var(--accent); text-decoration:none; border-bottom:1px solid currentColor;}
+nav.crumb a:focus-visible{outline:2px solid var(--accent); outline-offset:3px;}
+.empty{margin-top:40px; padding:28px 0; border-block:1px solid var(--rule); text-align:center; color:var(--ink-soft);}
+@media (max-width:420px){
+  .nameplate h1{font-size:27px;}
+  article h3{font-size:18px;}
+  dl.notes{grid-template-columns:1fr; gap:2px;}
+  dl.notes dt{padding-top:.5em;}
+}
+</style>
+</head><body><div class="wrap">
+<header class="nameplate">
+<h1 class="mincho">PubMed 朝刊</h1>
+<div class="sub mono">
+<span>2026-12-19</span>
+<span>採用 5 件 / 見送り 12 件</span>
+<span class="scope">高齢者救急・急性期</span>
+</div></header>
+<nav class="crumb mono"><a href="./archive.html">過去号一覧 &rarr;</a></nav>
+<h2 class="band fyi">🟡 参考<span class="count mono">5</span></h2>
+<article class="p-fyi"><div class="eyebrow mono"><span class="j">BMC Geriatr</span><span class="sep">/</span><span>単施設後ろ向き観察研究(横断)</span><span class="sep">/</span><span class="mono">n = 228</span></div><h3 class="mincho"><span class="num mono">1</span>85歳以上の転倒受診では、ベンゾジアゼピン使用が大腿骨近位部骨折の多さと関連していた</h3><p class="orig">Medication burden and high-risk drug exposure associated with fall-related  complications in adults aged 85 years and older presenting to the emergency  department: a retrospective observational study.</p><ul class="findings"><li>ベンゾジアゼピン使用と大腿骨近位部骨折: 35.5% vs. 16.2%; aOR 2.93, 95% CI 1.22-7.08</li><li>β遮断薬使用と外傷性脳損傷: aOR 2.52, 95% CI 1.22-5.22</li><li>利尿薬使用と縫合を要する裂創: aOR 3.23, 95% CI 1.49-7.02</li><li>入院と独立して関連: 骨折あり aOR 11.16, 95% CI 5.38-23.13、ACBスコア高値 aOR 1.60, 95% CI 1.23-2.08</li></ul><dl class="notes"><dt>臨床的含意</dt><dd class="imp">超高齢の転倒受診では、ポリファーマシーの有無よりも、ベンゾジアゼピンなど個別のFRIDを見直すべき薬として洗い出す</dd><dt>限界</dt><dd class="lim">単施設・後ろ向きで、フレイルと抗凝固薬・抗血小板薬のデータがなく、仮説生成にとどまる</dd></dl><footer><button class="save mono" type="button" data-date="2026-12-19" data-pmid="43193921">📥 Notionに保存</button><span class="tags mono">#転倒　#ポリファーマシー　#大腿骨近位部骨折</span><a class="mono" href="https://pubmed.ncbi.nlm.nih.gov/43193921/" target="_blank" rel="noopener">PubMed 43193921 &rarr;</a></footer></article>
+<article class="p-fyi"><div class="eyebrow mono"><span class="j">PLoS One</span><span class="sep">/</span><span>観察研究(RCTの二次解析)</span><span class="sep">/</span><span class="mono">n = 100</span></div><h3 class="mincho"><span class="num mono">2</span>肥満を伴う高齢2型糖尿病では、SARC-Fでサルコペニア肥満を拾えない</h3><p class="orig">Clinical utility of the SARC-F questionnaire for assessing sarcopenic obesity in  community-dwelling older adults with diabetes and obesity.</p><ul class="findings"><li>72%がサルコペニア肥満の基準を満たした</li><li>識別能はどの機能基準でも低い(AUC = 0.59-0.62; 30STS: AUC = 0.62, NPV = 43%)</li><li>握力基準: AUC = 0.61(BMI層別), PPV = 16%</li></ul><dl class="notes"><dt>臨床的含意</dt><dd class="imp">肥満を伴う高齢2型糖尿病では、SARC-Fだけでスクリーニングせず、筋力と体組成を直接測る</dd><dt>限界</dt><dd class="lim">地域在住の100例と小規模で、急性期の入院患者にはそのまま当てはまらない</dd></dl><footer><button class="save mono" type="button" data-date="2026-12-19" data-pmid="43204545">📥 Notionに保存</button><span class="tags mono">#サルコペニア　#糖尿病　#スクリーニング</span><a class="mono" href="https://pubmed.ncbi.nlm.nih.gov/43204545/" target="_blank" rel="noopener">PubMed 43204545 &rarr;</a></footer></article>
+<article class="p-fyi"><div class="eyebrow mono"><span class="j">Scand J Prim Health Care</span><span class="sep">/</span><span>多施設前向き妥当性研究</span><span class="sep">/</span><span class="mono">n = 578</span></div><h3 class="mincho"><span class="num mono">3</span>3項目のFastFrailで、救急相談の高齢者の施設入所と要介護化リスクを予測できた</h3><p class="orig">Validity of FastFrail for identifying increased risk of frailty-related outcomes  after medical calls: a multicentre study in Norwegian urgent care centres.</p><ul class="findings"><li>施設入所: RR 5.86 (2.62-13.08)</li><li>在宅ケアへの依存の増加: RR 4.66 (1.91-11.40)</li><li>移動能力の低下: RR 2.16 (1.17-4.00)</li><li>フレイル有病率: FastFrail 49%、CFS 60%</li></ul><dl class="notes"><dt>臨床的含意</dt><dd class="imp">時間のない電話トリアージでも、3問で予後不良の高齢者を拾える。リスクのパターンはCFSと同程度だった</dd><dt>限界</dt><dd class="lim">最高緊急度の患者と施設入所者は除外。評価をケア方針の判断に組み込む効果は未検証</dd></dl><footer><button class="save mono" type="button" data-date="2026-12-19" data-pmid="43185792">📥 Notionに保存</button><span class="tags mono">#フレイル　#トリアージ　#予後予測</span><a class="mono" href="https://pubmed.ncbi.nlm.nih.gov/43185792/" target="_blank" rel="noopener">PubMed 43185792 &rarr;</a></footer></article>
+<article class="p-fyi"><div class="eyebrow mono"><span class="j">J Int Med Res</span><span class="sep">/</span><span>多施設後ろ向きコホート(レジストリ)</span><span class="sep">/</span><span class="mono">n = 3348</span></div><h3 class="mincho"><span class="num mono">4</span>入院中の記録から作ったフレイル指数で、入院高齢者の死亡リスクを層別化できた</h3><p class="orig">Frailty index and mortality in hospitalized older patients: An application to the  Registro Politerapie Societa Italiana di Medicina Interna register.</p><ul class="findings"><li>全死亡(第3三分位 vs 第1三分位): OR 2.99, 95% CI 2.25-3.97</li><li>Cox: HR 1.91, 95% CI 1.51-2.43(第2三分位)、HR 2.78, 95% CI 2.15-2.91(第3三分位)</li><li>全死亡率12.7%、院内死亡率3.2%</li></ul><dl class="notes"><dt>臨床的含意</dt><dd class="imp">日常の入院データからフレイルを自動でスクリーニングし、リスク層別化に使える可能性がある</dd><dt>限界</dt><dd class="lim">調整因子は年齢と性別のみで後ろ向き。外部での検証や介入への結びつきは示されていない</dd></dl><footer><button class="save mono" type="button" data-date="2026-12-19" data-pmid="43200596">📥 Notionに保存</button><span class="tags mono">#フレイル　#予後予測　#入院</span><a class="mono" href="https://pubmed.ncbi.nlm.nih.gov/43200596/" target="_blank" rel="noopener">PubMed 43200596 &rarr;</a></footer></article>
+<article class="p-fyi"><div class="eyebrow mono"><span class="j">JDR Clin Trans Res</span><span class="sep">/</span><span>多施設プラグマティックRCT(非盲検)</span><span class="sep">/</span><span class="mono">n = 1159</span></div><h3 class="mincho"><span class="num mono">5</span>う蝕リスクの高い50歳以上への高濃度フッ素歯磨剤の処方で、治療の必要がわずかに減った</h3><p class="orig">REFLECT: A Randomised controlled trial to Evaluate the effectiveness and cost  benefit of prescribing high dose FLuoride toothpaste in preventing and treating  dEntal Caries in high-risk older adulTs.</p><ul class="findings"><li>治療を要した割合: 279/420 [66.4%] vs 302/427 [70.7%]; odds ratio 0.76, 95% CI 0.55 to 1.04; P = 0.09</li><li>正味便益がプラスとなる確率 &gt;90%</li><li>介入群の非重篤な歯磨剤関連症状 14 (2.4%)</li></ul><dl class="notes"><dt>臨床的含意</dt><dd class="imp">う蝕リスクの高い高齢者には、口腔ケアの一環として5,000ppmフッ素歯磨剤の処方を検討する余地がある</dd><dt>限界</dt><dd class="lim">主要評価項目は有意差なし。平均63歳でほぼ全員が在宅、主要評価項目のデータ欠測も多い</dd></dl><footer><button class="save mono" type="button" data-date="2026-12-19" data-pmid="43191681">📥 Notionに保存</button><span class="tags mono">#口腔ケア　#RCT　#予防</span><a class="mono" href="https://pubmed.ncbi.nlm.nih.gov/43191681/" target="_blank" rel="noopener">PubMed 43191681 &rarr;</a></footer></article>
+<div class="colophon"><span class="line">出典 PubMed / 取得窓 直近14日（PubMed登録日）・既配信は除外済み。</span><span class="line">数値は抄録の記載をそのまま写している。判断の前に必ず原著にあたること。</span></div></div>
+<script>
+(function(){
+  var W = "https://pubmed-inbox.okystthk.workers.dev";
+  document.addEventListener('click', function(ev){
+    var b = ev.target.closest('button.save');
+    if(!b || b.disabled) return;
+    var prev = b.textContent;
+    b.disabled = true; b.textContent = '保存中…';
+    fetch(W + '/save', {
+      method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({date: b.dataset.date, pmid: b.dataset.pmid})
+    }).then(function(r){ return r.ok ? r.json() : Promise.reject(r.status); })
+      .then(function(){
+        b.textContent = '✓ 保存待ち（数分でNotionへ）'; b.classList.add('done');
+        try{ localStorage.setItem('saved:'+b.dataset.date+':'+b.dataset.pmid,'1'); }catch(e){}
+      })
+      .catch(function(){
+        b.disabled = false; b.textContent = prev;
+        b.classList.add('failed');
+        setTimeout(function(){ b.classList.remove('failed'); }, 2000);
+      });
+  });
+  // 同じ端末で押した分は、開き直しても「保存済み」のまま見える
+  try{
+    document.querySelectorAll('button.save').forEach(function(b){
+      if(localStorage.getItem('saved:'+b.dataset.date+':'+b.dataset.pmid)){
+        b.disabled = true; b.textContent = '✓ 保存済み'; b.classList.add('done');
+      }
+    });
+  }catch(e){}
+})();
+</script>
+</body></html>
